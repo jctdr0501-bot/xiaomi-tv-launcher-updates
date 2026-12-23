@@ -1,11 +1,11 @@
 {
-  "version": "1.8.0",
-  "versionCode": 27,
-  "file": "pkg-b1996f4c1f223a6c.enc",
-  "sha256": "b1996f4c1f223a6c9be354763c699bbbc9cad69d897df5f0f6b8b80479b15e83",
-  "size": 3229731,
-  "iv": "IUpIE2TnT87a8rGa",
-  "key": "hrEra5TNB5xik4ZL7gdvQUdGuRo0ToH27I9KgbNmmak=",
-  "notes": "線上更新、電視瘦身安全清單、按鍵攔截自動開啟",
-  "signature": "MEYCIQCXY5GVRakAy+AuMHplnVLt4X6dZD02+2Z6fbSN5Iby1QIhAJIfvjnYcaZ9WwL7RjAftEmtlgL455CyNIBU4U2it4m+"
+  "version": "1.8.2",
+  "versionCode": 29,
+  "file": "pkg-3030649d7b41eac7.enc",
+  "sha256": "3030649d7b41eac760d587e5a6443cc7e9b86ef202f2b5ec58faca7d2227f064",
+  "size": 3233827,
+  "iv": "4BTZdz3skumSpR30",
+  "key": "1+mb6CZlYzjOf95xhJCpDYh1YYPxcSOWKeuxAm1D70I=",
+  "notes": "瘦身預勾安全項一鍵套用、按鍵攔截開啟驗證、Home錯位修復",
+  "signature": "MEYCIQDdsyTE8m6azFOgI9uW4OrfrjH1sDRV7E+rYiWCR53z5gIhAPIpBZKVLjw5NTkGQdSXfvi8SWyczueX+Z87MJDF8Ubq"
 }
