@@ -1,0 +1,11 @@
+{
+  "version": "1.2.5",
+  "versionCode": 9,
+  "file": "pkg-004d8f5398f35f90.enc",
+  "sha256": "004d8f5398f35f90a44bc1a918b564b695eb21ff4a416eb3915cd73407136a74",
+  "size": 709979,
+  "iv": "IlfMonYmijBc1a8c",
+  "key": "eUGY/JgO+wYGvHEbC/y0WcY0BCzdwbI9CaAfWXiSMik=",
+  "notes": "底色加深、快捷鍵修復、圖示等比例、Home回上次位置",
+  "signature": "MEYCIQD5UE/rvLDF7m2NHlPdZGrzGCasdE51AsQ3tx0d0naJ9QIhANyGE9AsONouVUTrQj3DQKIUt7r9E24dBgnWCD/r4frl"
+}
