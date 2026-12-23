@@ -1,11 +1,11 @@
 {
-  "version": "1.2.7",
-  "versionCode": 11,
-  "file": "pkg-f0dd43dece88e195.enc",
-  "sha256": "f0dd43dece88e195d06bc775d30ab7f25b65b2db850c81de26f360b773404c07",
+  "version": "1.2.8",
+  "versionCode": 12,
+  "file": "pkg-f8fd8908896e90a1.enc",
+  "sha256": "f8fd8908896e90a1d542e7dfe184818a67078a87119349eb3db57d2b48fbbfdf",
   "size": 709979,
-  "iv": "C/tazoGc8KAcOvdx",
-  "key": "kiBbEHvrpEzo/0LGxah81H+8VWLnymfArP+Dj4+gjQQ=",
-  "notes": "Home錯位修復、焦點底板濃淡取中間、齒輪/YouTube/APPS按鍵與自定義修復",
-  "signature": "MEYCIQCJi8AWOxQ2LLQL6euCKoHvfodu1M7kxToHzLk1uDs05QIhALuMGUsGjDObKUm4I0DYyYLemNwGxsLiDkSDT3R2OrUt"
+  "iv": "+WVOMFWuLFX4tcL+",
+  "key": "TyEAKAhvUHUd+KcA+06gvZQ8nAX1KhtK51pKh0bHlCA=",
+  "notes": "修快捷鍵第一次有反應後來沒反應、APPS第二次切換、長按自定義",
+  "signature": "MEUCIH9bNOoR8ODbiyvG3GRbvDdwazhMKX9F4197ZZC242pKAiEA0Tu3hOy21Bc87CAHED+oQVDUyUf356BESpFuZHSfNyY="
 }

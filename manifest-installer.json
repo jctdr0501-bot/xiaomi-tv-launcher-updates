@@ -1,11 +1,11 @@
 {
-  "version": "1.8.2",
-  "versionCode": 29,
-  "file": "pkg-3030649d7b41eac7.enc",
-  "sha256": "3030649d7b41eac760d587e5a6443cc7e9b86ef202f2b5ec58faca7d2227f064",
+  "version": "1.8.3",
+  "versionCode": 30,
+  "file": "pkg-9c70ea5c6a77cd7e.enc",
+  "sha256": "9c70ea5c6a77cd7ed6d38e9491a1befe3b82e8bf37e341881d1ca170fe88f1aa",
   "size": 3233827,
-  "iv": "4BTZdz3skumSpR30",
-  "key": "1+mb6CZlYzjOf95xhJCpDYh1YYPxcSOWKeuxAm1D70I=",
-  "notes": "瘦身預勾安全項一鍵套用、按鍵攔截開啟驗證、Home錯位修復",
-  "signature": "MEYCIQDdsyTE8m6azFOgI9uW4OrfrjH1sDRV7E+rYiWCR53z5gIhAPIpBZKVLjw5NTkGQdSXfvi8SWyczueX+Z87MJDF8Ubq"
+  "iv": "psVd6XRcUMYKyJIL",
+  "key": "n1PovYsM5f+SgzpuznQO5fWXi8hg+igsMyKpjXacH2I=",
+  "notes": "修快捷鍵第一次有反應後來沒反應",
+  "signature": "MEUCIASwjmk94iSsA16TDCbwhRv15WwMS/AgFJVANyo8zm2kAiEAu7wRj5DI+yeYwCp/oxxhnVpqpq5fsBmK7un37cmTwoA="
 }
