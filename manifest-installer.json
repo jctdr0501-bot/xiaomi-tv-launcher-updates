@@ -1,11 +1,11 @@
 {
-  "version": "1.9.1",
-  "versionCode": 32,
-  "file": "pkg-58e3ecf44625a243.enc",
-  "sha256": "58e3ecf44625a2435f867436949227f1b6cee3fa7631b0e19a75013676e8ca27",
-  "size": 3500234,
-  "iv": "1KhZULCFSqCZ6xEJ",
-  "key": "VB71uzdoPpE+eKbe67s87cvEFBl6ISRjf9No+tsEeV4=",
-  "notes": "瘦身預勾修正+瘦身頁記憶體顯示+排App佈局頁重做+桌布即時同步回讀確認",
-  "signature": "MEUCIE/Oyi6mIb+EJFP7gRACChU7n+D+Bqq/KCxmXQbbk1cEAiEA8Zyn+QKiMOykxqvheE+LlWK7KutuGNTwwiHLDwp4mEc="
+  "version": "1.9.2",
+  "versionCode": 33,
+  "file": "pkg-fe36bd5a9e513913.enc",
+  "sha256": "fe36bd5a9e51391310f4d539ea49ae6f20100ee638038057af5c07ca6069739b",
+  "size": 3504330,
+  "iv": "eERhxW6DqejLHaqh",
+  "key": "33MudeXjuLhgzklFaemerGIGk3zRTXXHwEVk/Mdme8U=",
+  "notes": "首頁更新卡（開App自動檢查、有新版紅點）＋安裝桌面一鍵接管含安全瘦身開關",
+  "signature": "MEUCIQCdnOl3LAFxIdKbmKCVcxJvOvojPd3v3JsBVK3m91mhpgIgFhbS0n76Ek0Qzdw+nKx1gfwP88/hN2A/riSogTh/pC4="
 }
