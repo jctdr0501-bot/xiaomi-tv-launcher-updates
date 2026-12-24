@@ -1,11 +1,11 @@
 {
-  "version": "1.8.3",
-  "versionCode": 30,
-  "file": "pkg-9c70ea5c6a77cd7e.enc",
-  "sha256": "9c70ea5c6a77cd7ed6d38e9491a1befe3b82e8bf37e341881d1ca170fe88f1aa",
-  "size": 3233827,
-  "iv": "psVd6XRcUMYKyJIL",
-  "key": "n1PovYsM5f+SgzpuznQO5fWXi8hg+igsMyKpjXacH2I=",
-  "notes": "修快捷鍵第一次有反應後來沒反應",
-  "signature": "MEUCIASwjmk94iSsA16TDCbwhRv15WwMS/AgFJVANyo8zm2kAiEAu7wRj5DI+yeYwCp/oxxhnVpqpq5fsBmK7un37cmTwoA="
+  "version": "1.9.0",
+  "versionCode": 31,
+  "file": "pkg-63c4de056adbcb78.enc",
+  "sha256": "63c4de056adbcb781a71ae1ad9dcd31a166e41ce3e942058b604d5bf6789df3a",
+  "size": 3237923,
+  "iv": "t4688NGLvqkzUCEL",
+  "key": "/yAkaX093p9+Af1El3Db9Oj/l7XTngHiw6i8bWCZ7TI=",
+  "notes": "同步新版面預覽，內嵌電視桌面 v1.3.0",
+  "signature": "MEQCIA8UPWk1Yv4X2qoRG+2afs8y5YTxhyU2SjGExnEdjzWiAiA3/fa53PFhnIdBCwibX83HjUY9FHevrkKYxAs7YIs3Sw=="
 }

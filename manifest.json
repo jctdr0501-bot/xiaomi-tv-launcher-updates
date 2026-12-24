@@ -1,11 +1,11 @@
 {
-  "version": "1.2.8",
-  "versionCode": 12,
-  "file": "pkg-f8fd8908896e90a1.enc",
-  "sha256": "f8fd8908896e90a1d542e7dfe184818a67078a87119349eb3db57d2b48fbbfdf",
-  "size": 709979,
-  "iv": "+WVOMFWuLFX4tcL+",
-  "key": "TyEAKAhvUHUd+KcA+06gvZQ8nAX1KhtK51pKh0bHlCA=",
-  "notes": "修快捷鍵第一次有反應後來沒反應、APPS第二次切換、長按自定義",
-  "signature": "MEUCIH9bNOoR8ODbiyvG3GRbvDdwazhMKX9F4197ZZC242pKAiEA0Tu3hOy21Bc87CAHED+oQVDUyUf356BESpFuZHSfNyY="
+  "version": "1.3.0",
+  "versionCode": 13,
+  "file": "pkg-6caac7f8cedb6184.enc",
+  "sha256": "6caac7f8cedb618475b642a5c7a6948c10185e5f105f2fbb4b1239667e45451f",
+  "size": 714075,
+  "iv": "veG8Tsq6dvVhoZtr",
+  "key": "VjYeL3/bGIJHqK4F3Pw4Sr18z7x5Ub1aQb73BmCYoEc=",
+  "notes": "參考風格新版面：三藥丸、第一列玻璃帶、焦點只放大",
+  "signature": "MEUCIQDLmbyrcnWx8fd944ckNJOVmpvADISZ8MuYH1LVCph18wIgVHJWVigGSS5XmBMJFoBrX8lAMzk9vpu2S9VJs36UshA="
 }
