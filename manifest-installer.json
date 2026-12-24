@@ -1,11 +1,11 @@
 {
-  "version": "1.9.2",
-  "versionCode": 33,
-  "file": "pkg-fe36bd5a9e513913.enc",
-  "sha256": "fe36bd5a9e51391310f4d539ea49ae6f20100ee638038057af5c07ca6069739b",
-  "size": 3504330,
-  "iv": "eERhxW6DqejLHaqh",
-  "key": "33MudeXjuLhgzklFaemerGIGk3zRTXXHwEVk/Mdme8U=",
-  "notes": "首頁更新卡（開App自動檢查、有新版紅點）＋安裝桌面一鍵接管含安全瘦身開關",
-  "signature": "MEUCIQCdnOl3LAFxIdKbmKCVcxJvOvojPd3v3JsBVK3m91mhpgIgFhbS0n76Ek0Qzdw+nKx1gfwP88/hN2A/riSogTh/pC4="
+  "version": "1.9.4",
+  "versionCode": 35,
+  "file": "pkg-5a21974d1092e580.enc",
+  "sha256": "5a21974d1092e5802817c49868aba157a0d872e5e7018df89ad2663415bf22ce",
+  "size": 3520714,
+  "iv": "zWCFbZnmHbXxf45w",
+  "key": "1dkrWAsHd0P2uIPDxDaEoYAZMc/33KQ7VLl2aNnGmKs=",
+  "notes": "更新入口只留首頁＋安裝後設定快照一鍵還原＋原廠還原點 NAS 釘住永不輪替＋還原頁標籤白話",
+  "signature": "MEYCIQCupuKA/zJnLdPQVxJua60ma0ZVdnQgBy5DKpuEkkSsewIhAMa97NL5xak/XTcj+D4mvvyqInTORqA1cODj7KwADZVI"
 }
