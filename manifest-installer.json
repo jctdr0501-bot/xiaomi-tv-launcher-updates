@@ -1,11 +1,11 @@
 {
-  "version": "1.9.0",
-  "versionCode": 31,
-  "file": "pkg-63c4de056adbcb78.enc",
-  "sha256": "63c4de056adbcb781a71ae1ad9dcd31a166e41ce3e942058b604d5bf6789df3a",
-  "size": 3237923,
-  "iv": "t4688NGLvqkzUCEL",
-  "key": "/yAkaX093p9+Af1El3Db9Oj/l7XTngHiw6i8bWCZ7TI=",
-  "notes": "同步新版面預覽，內嵌電視桌面 v1.3.0",
-  "signature": "MEQCIA8UPWk1Yv4X2qoRG+2afs8y5YTxhyU2SjGExnEdjzWiAiA3/fa53PFhnIdBCwibX83HjUY9FHevrkKYxAs7YIs3Sw=="
+  "version": "1.9.1",
+  "versionCode": 32,
+  "file": "pkg-58e3ecf44625a243.enc",
+  "sha256": "58e3ecf44625a2435f867436949227f1b6cee3fa7631b0e19a75013676e8ca27",
+  "size": 3500234,
+  "iv": "1KhZULCFSqCZ6xEJ",
+  "key": "VB71uzdoPpE+eKbe67s87cvEFBl6ISRjf9No+tsEeV4=",
+  "notes": "瘦身預勾修正+瘦身頁記憶體顯示+排App佈局頁重做+桌布即時同步回讀確認",
+  "signature": "MEUCIE/Oyi6mIb+EJFP7gRACChU7n+D+Bqq/KCxmXQbbk1cEAiEA8Zyn+QKiMOykxqvheE+LlWK7KutuGNTwwiHLDwp4mEc="
 }

@@ -1,11 +1,11 @@
 {
-  "version": "1.3.0",
-  "versionCode": 13,
-  "file": "pkg-6caac7f8cedb6184.enc",
-  "sha256": "6caac7f8cedb618475b642a5c7a6948c10185e5f105f2fbb4b1239667e45451f",
+  "version": "1.3.1",
+  "versionCode": 14,
+  "file": "pkg-3e8383e3c95ffdb8.enc",
+  "sha256": "3e8383e3c95ffdb80c3a2536e67c69799388defc78634e9b52cb56915aac9619",
   "size": 714075,
-  "iv": "veG8Tsq6dvVhoZtr",
-  "key": "VjYeL3/bGIJHqK4F3Pw4Sr18z7x5Ub1aQb73BmCYoEc=",
-  "notes": "參考風格新版面：三藥丸、第一列玻璃帶、焦點只放大",
-  "signature": "MEUCIQDLmbyrcnWx8fd944ckNJOVmpvADISZ8MuYH1LVCph18wIgVHJWVigGSS5XmBMJFoBrX8lAMzk9vpu2S9VJs36UshA="
+  "iv": "fXvlxQ/S0WWemNu7",
+  "key": "GHjxsjLb5XPkvsmqGQrMfdYBCkEDM/qurIHzWEB41po=",
+  "notes": "桌布套用回報與即時同步檢查（2秒輪詢排佈局/桌布變更）",
+  "signature": "MEUCIQDXun4nNZrG2jZADgeLauf15Lvn2uyr8kDGo2p/TioacgIgIV2UYc9VHZABMwOmtr+wKEkolA4fkfjVdOceyg8TRoM="
 }
